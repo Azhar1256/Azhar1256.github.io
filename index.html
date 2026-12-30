@@ -64,7 +64,6 @@ button{font:inherit;color:inherit}
 .hero{padding-block:clamp(2.5rem,6vw,4.5rem) 2rem}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
 .idrow{display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem}
-.idrow img{width:4.25rem;height:4.25rem;border-radius:50%;object-fit:cover;object-position:50% 25%;border:2px solid var(--surface);box-shadow:var(--shadow)}
 .hero h1{font-size:var(--s4);letter-spacing:-.01em}
 .hero h1 em{font-style:italic;color:var(--accent)}
 .lede{font-size:var(--s1);color:var(--muted);margin-top:1rem;max-width:34rem}
@@ -298,7 +297,6 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
     <div class="hero-grid">
       <div>
         <div class="idrow">
-          <img src="img/profile.jpg" alt="Portrait of Md Azharul Islam" width="68" height="68">
           <div>
             <div class="label">Sydney, NSW</div>
             <div class="mono muted">Business Analyst · Master of Business Analytics</div>
@@ -335,7 +333,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
 
     <div class="facts">
       <div class="fact"><b>2+ yrs</b><span>business analysis, ERP and travel-tech</span></div>
-      <div class="fact"><b>75.6</b><span>WAM at Macquarie (Distinction avg.)</span></div>
+      <div class="fact"><b>3</b><span>High Distinctions at Macquarie so far</span></div>
       <div class="fact"><b>4</b><span>peer-reviewed conference papers, co-author</span></div>
       <div class="fact"><b>Top 1%</b><span>Vice-Chancellor's International Scholarship</span></div>
     </div>
@@ -364,7 +362,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
           <h3>Master of Business Analytics</h3>
           <div class="when">Macquarie University, Sydney · Jul 2025 – expected Jun 2027</div>
           <ul>
-            <li>Weighted Average Mark <b>75.6</b>, Distinction average (as at July 2026)</li>
+            <li><b>12 of 16</b> units completed, with three High Distinctions (December 2026)</li>
             <li>Vice-Chancellor's International Scholarship, top 1% of international applicants</li>
           </ul>
           <div class="label" style="margin-top:1rem">Completed units</div>
@@ -377,12 +375,9 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
             <span class="chip">BUSA6430 Business Applications of AI</span>
             <span class="chip">ACCG8048 Business Ethics &amp; Sustainability</span>
             <span class="chip">COMP6010 Fundamentals of Programming</span>
-          </div>
-          <div class="label" style="margin-top:1rem">Enrolled this session</div>
-          <div class="chips">
+            <span class="chip">BUSA8090 Data &amp; Visualisation <b>D</b></span>
+            <span class="chip">COMP6210 Big Data <b>D</b></span>
             <span class="chip">BUSA8001 Applied Predictive Analytics</span>
-            <span class="chip">BUSA8090 Data &amp; Visualisation</span>
-            <span class="chip">COMP6210 Big Data</span>
             <span class="chip">MGMT8040 Project Management</span>
           </div>
         </article>
@@ -411,7 +406,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
             <h3>Strongest Macquarie units</h3>
             <span class="label">Marks out of 100, Macquarie grade bands shaded</span>
           </div>
-          <div class="chart-box" style="border:0;padding:.5rem 0 0"><svg id="grades" role="img" aria-label="Bar chart of unit marks: Inference, Modelling and Forecasting 89; Data Science 86; Techniques in Business Analytics 85; overall WAM 75.6"></svg></div>
+          <div class="chart-box" style="border:0;padding:.5rem 0 0"><svg id="grades" role="img" aria-label="Bar chart of unit marks: Inference, Modelling and Forecasting 89; Data Science 86; Techniques in Business Analytics 85; Data and Visualisation 79; Big Data 76"></svg></div>
         </article>
       </div>
     </div>
@@ -421,7 +416,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
     <div class="wrap">
       <div class="chap-head">
         <div class="label">Case studies</div>
-        <div><h2>How I approach product work</h2><p>Client work is described without client names, commercial terms or internal documents. The analytics dashboard is my own university project and is shown in full.</p></div>
+        <div><h2>How I approach product work</h2><p>Client work is described without client names, commercial terms or internal documents. The analytics dashboard comes from a university group project where I led the dashboard.</p></div>
       </div>
       <div class="tabs" role="tablist" id="caseTabs">
         <button class="tab" role="tab" aria-selected="true" data-case="dash"><small>Macquarie · 2026</small>Procurement risk dashboard</button>
@@ -447,12 +442,11 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
           <div class="callout" style="margin-top:1.25rem"><span class="label">What I'd do differently</span>The dashboard explains the current state but doesn't predict. The next step is to model which purchase orders are likely to fail mapping before they do, so the tool prevents problems as well as counting them.</div>
         </div>
         <div>
-          <button class="shot" type="button" id="dashShot" aria-label="Enlarge dashboard view"><img id="dashImg" src="img/sch_0.jpg" alt="Executive view of the procurement dashboard" loading="lazy"></button>
+          <button class="shot" type="button" id="dashShot" aria-label="Enlarge dashboard view"><img id="dashImg" src="img/sch_1.jpg" alt="Operational view of the procurement dashboard" loading="lazy"></button>
           <div class="shot-nav" id="dashNav">
-            <button type="button" aria-pressed="true" data-i="0">Executive</button>
-            <button type="button" aria-pressed="false" data-i="1">Operational</button>
-            <button type="button" aria-pressed="false" data-i="2">Financial</button>
-            <button type="button" aria-pressed="false" data-i="3">Automation</button>
+            <button type="button" aria-pressed="true" data-i="0">Operational</button>
+            <button type="button" aria-pressed="false" data-i="1">Financial</button>
+            <button type="button" aria-pressed="false" data-i="2">Automation</button>
           </div>
           <div class="kpis">
             <div class="kpi"><b>1,000</b><span>purchase orders modelled</span></div>
@@ -799,11 +793,12 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>redrawe
 })();
 
 /* ---------- Experience timeline ---------- */
+const NOW=(d=>Math.min(2027.4,d.getFullYear()+(d.getMonth()+d.getDate()/31)/12))(new Date());
 const roles=[
   {id:'bsc',lane:'Study',name:'BSc Computer Science & Engineering',org:'BRAC University, Dhaka',s:2019.37,e:2023.37,kind:'study',
    pts:['CGPA 3.61 / 4.00, 136 credits','Group thesis graded A+ on uncertainty in neural networks','Merit-based scholarship across three semesters']},
   {id:'mba',lane:'Study',name:'Master of Business Analytics',org:'Macquarie University, Sydney',s:2025.5,e:2027.45,kind:'study',expected:true,
-   pts:['WAM 75.6, Distinction average (July 2026)','Vice-Chancellor\'s International Scholarship, top 1%','Expected completion June 2027']},
+   pts:['12 of 16 units completed, three High Distinctions','Vice-Chancellor\'s International Scholarship, top 1%','Expected completion June 2027']},
   {id:'res',lane:'Research',name:'Undergraduate research group member',org:'Dept. of CSE, BRAC University',s:2021,e:2023.3,kind:'research',
    pts:['Co-authored four peer-reviewed conference papers on predictive uncertainty with Monte Carlo Dropout','Worked across CNN, transformer, RNN and graph neural network studies','Contributed to UnIC-Net, an uncertainty-aware hybrid architecture for disease identification']},
   {id:'tutor',lane:'Research',name:'Student Tutor, MAT110',org:'Dept. of Mathematics & Natural Sciences, BRAC University',s:2022.08,e:2022.95,kind:'research',
@@ -812,9 +807,9 @@ const roles=[
    pts:['Requirements and UI/UX frameworks for a B2C air ticketing website and app with 100,000+ downloads','SQL and Excel analysis of transactional and user data to inform product decisions','Coordinated supplier and payment integrations, including Emirates, Sabre, Galileo, Verteil and Bdtickets']},
   {id:'az',lane:'Analyst work',name:'Business Analyst',org:'Analyzen Bangladesh Ltd., Dhaka',s:2024.75,e:2025.45,kind:'work',
    pts:['Requirements for the 2.0 release of a microcredit ERP: product configuration, approvals, access control, audit trail','Power BI reporting on SQL-consolidated data','Led a local business directory app end to end: MVP scoping, user journeys, wireframes, UAT']},
-  {id:'ck',lane:'Part-time',name:'Sales Consultant',org:'Calvin Klein (PVH Group), Sydney',s:2025.75,e:2026.78,kind:'part',now:true,
+  {id:'ck',lane:'Part-time',name:'Sales Consultant',org:'Calvin Klein (PVH Group), Sydney',s:2025.75,e:NOW,kind:'part',now:true,
    pts:['Part-time alongside postgraduate study','Customer service, stockroom operations and visual merchandising']},
-  {id:'ww',lane:'Part-time',name:'Team Member',org:'Woolworths Supermarkets, Sydney',s:2025.75,e:2026.78,kind:'part',now:true,
+  {id:'ww',lane:'Part-time',name:'Team Member',org:'Woolworths Supermarkets, Sydney',s:2025.75,e:NOW,kind:'part',now:true,
    pts:['Part-time alongside postgraduate study','Replenishment, nightfill, stock rotation and customer service']},
 ];
 const laneNames=['Study','Research','Analyst work','Part-time'];
@@ -836,12 +831,12 @@ function drawTimeline(){
     const g=el('g',{class:'tl-bar'+(r.id===activeRole?' on':''),tabindex:0,role:'button','aria-label':`${r.name}, ${r.org}`},svg);
     g.style.opacity=r.id===activeRole?1:.72;
     const rect=el('rect',{x:x(r.s),y,width:Math.max(6,x(r.e)-x(r.s)),height:h,rx:4,fill:col[r.kind]},g);
-    if(r.expected){const ex=el('rect',{x:x(2026.78),y,width:x(r.e)-x(2026.78),height:h,rx:4,fill:css('--surface'),stroke:col[r.kind],'stroke-dasharray':'4 3'},g);rect.setAttribute('width',x(2026.78)-x(r.s));}
+    if(r.expected){const ex=el('rect',{x:x(NOW),y,width:x(r.e)-x(NOW),height:h,rx:4,fill:css('--surface'),stroke:col[r.kind],'stroke-dasharray':'4 3'},g);rect.setAttribute('width',x(NOW)-x(r.s));}
     if(r.id===activeRole)el('rect',{x:x(r.s)-3,y:y-3,width:Math.max(6,x(r.e)-x(r.s))+6,height:h+6,rx:6,fill:'none',stroke:css('--accent'),'stroke-width':2},g);
     const pick=()=>{activeRole=r.id;drawTimeline();showRole();};
     g.addEventListener('click',pick);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick();}});
   });
-  const nx=x(2026.78);el('line',{x1:nx,x2:nx,y1:T-12,y2:H-26,stroke:css('--accent'),'stroke-width':1.5,'stroke-dasharray':'3 3'},svg);
+  const nx=x(NOW);el('line',{x1:nx,x2:nx,y1:T-12,y2:H-26,stroke:css('--accent'),'stroke-width':1.5,'stroke-dasharray':'3 3'},svg);
   const nt=el('text',{x:nx,y:T-14,'text-anchor':'middle',style:`fill:${css('--accent')}`},svg);nt.textContent='today';
 }
 function showRole(){
@@ -853,7 +848,7 @@ drawTimeline();showRole();redrawers.push(drawTimeline);
 /* ---------- Grades chart ---------- */
 function drawGrades(){
   const svg=$('#grades');svg.innerHTML='';
-  const rows=[['Inference, Modelling & Forecasting',89,'HD'],['Data Science',86,'HD'],['Techniques in Business Analytics',85,'HD'],['Overall WAM (Jul 2026)',75.6,'D']];
+  const rows=[['Inference, Modelling & Forecasting',89,'HD'],['Data Science',86,'HD'],['Techniques in Business Analytics',85,'HD'],['Data & Visualisation',79,'D'],['Big Data',76,'D']];
   const W=1000,L=260,R=60,rowH=40,T=30,H=T+rows.length*rowH+30;
   svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
   const x=v=>L+(v-40)/(100-40)*(W-L-R);
@@ -864,7 +859,7 @@ function drawGrades(){
   rows.forEach(([n,v,g],i)=>{
     const y=T+i*rowH+6;
     const lt=el('text',{x:L-12,y:y+17,'text-anchor':'end',style:`fill:${css('--ink')}`},svg);lt.textContent=n;
-    const bar=el('rect',{x:x(40),y,width:0,height:24,rx:3,fill:i===3?css('--band'):css('--accent')},svg);
+    const bar=el('rect',{x:x(40),y,width:0,height:24,rx:3,fill:v<85?css('--band'):css('--accent')},svg);
     const w=x(v)-x(40);
     if(reduce)bar.setAttribute('width',w);else requestAnimationFrame(()=>{bar.style.transition='width .9s cubic-bezier(.2,.7,.2,1)';bar.setAttribute('width',w);});
     const vt=el('text',{x:x(v)+8,y:y+17,style:`fill:${css('--ink')};font-family:var(--f-mono)`},svg);vt.textContent=v;
@@ -877,7 +872,7 @@ $$('#caseTabs .tab').forEach(t=>t.addEventListener('click',()=>{
   $$('#caseTabs .tab').forEach(o=>o.setAttribute('aria-selected',o===t));
   $$('.case').forEach(p=>p.hidden=p.dataset.panel!==t.dataset.case);
 }));
-const dashViews=[['img/sch_0.jpg','Executive view'],['img/sch_1.jpg','Operational view'],['img/sch_2.jpg','Financial exposure view'],['img/sch_3.jpg','Automation what-if view']];
+const dashViews=[['img/sch_1.jpg','Operational view'],['img/sch_2.jpg','Financial exposure view'],['img/sch_3.jpg','Automation what-if view']];
 let dashI=0;
 $$('#dashNav button').forEach(b=>b.addEventListener('click',()=>{dashI=+b.dataset.i;$('#dashImg').src=dashViews[dashI][0];$('#dashImg').alt=dashViews[dashI][1]+' of the procurement dashboard';$$('#dashNav button').forEach(o=>o.setAttribute('aria-pressed',o===b));}));
 const erp=[['Setup','Geographic setup: regions, branches and field areas that every later record hangs from.'],['Onboard','Member onboarding and KYC, including staff collecting data offline in remote areas.'],['Configure','Loan and savings products: instalment structures, eligibility rules, approval authority by role.'],['Disburse','Disbursement through approval hierarchies, with every action written to an audit trail.'],['Collect','Repayment and savings collection, and how missed instalments are handled.'],['Report','Transactional data flowing into a reporting layer for operations, audit and MIS teams.']];
@@ -1054,7 +1049,7 @@ function drawCw(f){
   drawUfo();
 }
 const repos=[
-  {t:'Skin cancer diagnosis with a deep CNN',u:'CSE438 · 2022',d:'Image classification of skin lesions with a deep convolutional neural network.',r:'CSE438',stack:'Python · TensorFlow / Keras'},
+  {t:'Skin cancer diagnosis with a deep CNN',u:'CSE438 · 2022',d:'Group project: image classification of skin lesions with a deep convolutional neural network. The repository is a fork.',r:'CSE438',stack:'Python · TensorFlow / Keras'},
   {t:'Corona vaccine management system',u:'CSE370 · 2021',d:'Web-based management system with a relational MySQL back end: database design, queries and application logic.',r:'CSE370',stack:'Django · MySQL'},
   {t:'Botfrag gaming website',u:'CSE470 · 2022',d:'Software engineering course project for a gaming community website.',r:'CSE470',stack:'Web application'},
   {t:'Valorant Troops networking project',u:'CSE421 · 2022',d:'Network topology design and configuration covering LAN/WAN concepts and routing.',r:'CSE421',stack:'Computer networks'},
@@ -1064,7 +1059,6 @@ $('#repoCards').innerHTML=repos.map(n=>`<article class="nb reveal"><div class="n
 
 /* ---------- Gallery + lightbox ---------- */
 const gal=[
-  {s:'img/sch_0.jpg',c:'Procurement dashboard: executive view',g:'dash',l:'Power BI · BUSA8030'},
   {s:'img/housing_correlation.jpg',c:'Bedrooms vs house area, r = 0.83',g:'xl',l:'Excel · BUSA6004'},
   {s:'img/sch_1.jpg',c:'Procurement dashboard: operational view',g:'dash',l:'Power BI · BUSA8030'},
   {s:'img/student_residuals.jpg',c:'Regression residuals vs fitted values',g:'py',l:'Python · BUSA8000'},
@@ -1111,7 +1105,7 @@ const skills={
     'Classification':['Logistic regression for transaction profitability (BUSA8000)'],
     'Data cleaning':['Missing values, duplicates, invalid entries and outliers in every notebook above','Messy CSV parsing in plain Python (COMP6010)']},
   'Programming & ML':{'Python':['Profitability model and sales analytics (BUSA8000 group)','Student performance regression and diamond pricing notebooks','UFO analytics program with 21 passing unit tests (COMP6010)','Hotel booking cancellation notebook','Research experiments'],
-    'TensorFlow / Keras':['Co-authored uncertainty research','Skin cancer CNN project (CSE438)'],
+    'TensorFlow / Keras':['Co-authored uncertainty research','Skin cancer CNN group project (CSE438)'],
     'Scikit-learn':['Logistic regression profitability model (BUSA8000)','Undergraduate ML coursework'],
     'OpenCV':['Image work in undergraduate ML projects'],
     'Java · C · C++':['Undergraduate CSE coursework'],
