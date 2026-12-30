@@ -7,29 +7,22 @@
 <meta name="description" content="Portfolio of Md Azharul Islam: business analyst, Master of Business Analytics candidate at Macquarie University, and co-author of research on uncertainty in deep learning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: a single reading column with a wide "instrument" hero; sections are chapters of a lab notebook,
+/* Layout: a playable hero, then flat colour bands. Earlier note: a single reading column with a wide "instrument" hero; sections are chapters of a lab notebook,
    charts and the uncertainty demo are the visual signature. Cobalt = signal, amber = uncertainty. */
 :root{
-  --paper:#f4f6f9; --surface:#ffffff; --ink:#132030; --muted:#566377; --line:#d8dee7;
-  --accent:#1f4fd1; --accent-soft:#e3e9fb; --band:#d9821f; --band-soft:rgba(217,130,31,.18);
-  --good:#2f8a5b; --shadow:0 1px 2px rgba(19,32,48,.06),0 8px 24px rgba(19,32,48,.06);
-  --f-display:"Newsreader",Georgia,"Times New Roman",serif;
-  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+  --paper:#ffffff; --surface:#ffffff; --ink:#12333a; --muted:#47646a; --line:#cfe0e0;
+  --accent:#0b7480; --accent-soft:#d9f0ef; --band:#e8447a; --band-soft:#ffdbe6;
+  --sun:#ffe15a; --sky:#0b7480; --deep:#084f58; --pink:#ff7fa5;
+  --good:#23795a; --shadow:none;
+  --f-display:"Lilita One","Arial Rounded MT Bold",Arial,sans-serif;
+  --f-body:"Figtree",system-ui,sans-serif;
+  --f-mono:"Figtree",system-ui,sans-serif;
   --s-1:.8125rem; --s0:1rem; --s1:1.1875rem; --s2:1.5rem; --s3:2.125rem; --s4:clamp(2.6rem,6vw,4.25rem);
   --wrap:72rem; --radius:10px;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#0d131b; --surface:#141c27; --ink:#e5eaf1; --muted:#97a3b5; --line:#263244;
-  --accent:#7f9dff; --accent-soft:#1c2a4d; --band:#f0a64e; --band-soft:rgba(240,166,78,.2);
-  --good:#5cc08b; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25); color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#0d131b; --surface:#141c27; --ink:#e5eaf1; --muted:#97a3b5; --line:#263244;
-  --accent:#7f9dff; --accent-soft:#1c2a4d; --band:#f0a64e; --band-soft:rgba(240,166,78,.2);
-  --good:#5cc08b; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25); color-scheme:dark}
-
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
@@ -268,13 +261,55 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
 
 .reveal{transition:transform .6s ease,opacity .6s ease}
 .reveal.pre{transform:translateY(10px);opacity:.001}
+/* fun edition */
+h1,h2,h3,.fact b,.stat b,.kpi b,.pub .yr b,.sub-h,.inst-head strong,.nb h3,.cw h3,.pub h3,.award h3{font-weight:400;letter-spacing:.005em}
+.label,.g-item figcaption span,.kind,.case h4,.sk-group h3{text-transform:none;letter-spacing:0;font-size:.875rem;font-weight:600;font-family:var(--f-body)}
+.tab small,.tag,.kind,.panel .when,.case .role,.stat span,.kpi span,.readout,.links a span{font-size:.8125rem}
+.top{background:var(--sun);border:0;backdrop-filter:none}
+.nav a{color:var(--ink);font-weight:600}.nav a:hover,.nav a.on{background:#fff}
+.brand{font-weight:400;font-size:1.35rem}
+.chap-head{grid-template-columns:1fr}.chap-head>.label{display:none}.chap-head p{color:var(--ink)}
+h2{font-size:clamp(2rem,4.4vw,3rem)}
+section.chap{border:0}
+#experience{background:#fff}#education{background:var(--accent-soft)}#cases{background:var(--sun)}
+#research{background:var(--band-soft)}#notebooks{background:#fff}#gallery{background:var(--accent-soft)}
+#skills{background:#fff}#recognition{background:var(--band-soft)}#contact{background:var(--sun)}
+.panel,.chart-box,.cw,.nb,.pub,.instrument,.g-item,.used{border:0}
+#notebooks .cw,#notebooks .nb,#experience .chart-box,#skills .used{background:#eef8f7}
+#cases .muted,#cases .case .role,#cases .case h4{color:#3b4c3c}#cases .callout{background:#fff;border:0;border-radius:10px}
+.tab{border:0;font-weight:600}.tab[aria-selected=true]{background:var(--ink);color:#fff}.tab[aria-selected=true] small{color:#cfe6e6}
+.btn{border:2px solid var(--ink);font-weight:700;min-height:44px}.btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.award,.awards,.links,.links a{border-color:#12333a33}.award .y,.award p{color:var(--ink)}
+footer{background:var(--sun);border:0;color:var(--ink)}
+#research .instrument{margin-bottom:1.5rem;max-width:56rem}
+/* hero game */
+.play{background:var(--sky);color:#fff;overflow:hidden}
+.play .wrap{padding-top:clamp(1.5rem,4vw,2.75rem)}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1.25rem 3rem;align-items:end}
+.play h1{font-size:clamp(2.3rem,5.2vw,3.9rem);line-height:1.02;color:#fff}
+.play .lede{color:#fff;margin:0}
+.play .btn{background:#fff;color:var(--ink);border-color:#fff}.play .btn.go{background:var(--sun);border-color:var(--sun)}
+.ask{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;align-items:baseline;margin-top:1.75rem}
+.ask b{font:400 clamp(1.25rem,2.6vw,1.7rem)/1.2 var(--f-display);flex:1 1 20rem}
+.ask span{font-weight:600}
+#sky{display:block;width:100%;height:clamp(240px,27vw,320px);cursor:ew-resize;touch-action:pan-y;user-select:none}
+#sky text{font:700 15px Figtree,sans-serif;fill:#fff}
+.dock{background:var(--deep)}
+.dock .wrap{padding-block:1rem 1.25rem;display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center}
+.dock label{flex:1 1 11rem;font-weight:600;display:grid;gap:.15rem}.dock input{width:100%;height:32px;accent-color:var(--sun)}
+.dock output{font-variant-numeric:tabular-nums}
+.say{flex:1 1 100%;margin:0;min-height:1.6em}
+#cow,#ufo{transition:transform .9s cubic-bezier(.3,.9,.3,1)}
+.play :focus-visible,.dock :focus-visible{outline-color:#fff}
+@media(max-width:760px){.intro{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#cow,#ufo{transition:none}}
 </style>
 </head>
 <body style="margin:0">
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">Azharul Islam</a>
+    <a class="brand" href="#top">Md Azharul Islam</a>
     <nav class="nav" aria-label="Sections">
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
@@ -286,51 +321,30 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
       <a href="#recognition">Recognition</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch colour theme">
-      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
-    </button>
   </div>
 </header>
 
 <main id="top">
-  <section class="hero wrap">
-    <div class="hero-grid">
-      <div>
-        <div class="idrow">
-          <div>
-            <div class="label">Sydney, NSW</div>
-            <div class="mono muted">Business Analyst · Master of Business Analytics</div>
-          </div>
-        </div>
-        <h1>Md Azharul Islam. I work out what to build, and <em>how sure</em> we can be.</h1>
-        <p class="lede">Business analyst with 2+ years on ERP, travel-tech and analytics platforms, now completing a Master of Business Analytics at Macquarie University. Before that, a computer science degree and co-authored research on uncertainty in neural networks.</p>
-        <div class="cta">
-          <a class="btn primary" href="#cases">See case studies</a>
-          <a class="btn" href="#research">Publications</a>
-          <a class="btn" href="#contact">Get in touch</a>
+  <section class="play" aria-label="Introduction and guessing game">
+    <div class="wrap">
+      <div class="intro">
+        <h1>I'm Md Azharul Islam. I work out what to build, and how sure we can be.</h1>
+        <div>
+          <p class="lede">Business analyst in Sydney with 2+ years on ERP and travel platforms, finishing a Master of Business Analytics at Macquarie.</p>
+          <div class="cta"><a class="btn" href="#cases">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
         </div>
       </div>
-
-      <figure class="instrument" style="margin:0">
-        <div class="inst-head">
-          <strong>Monte Carlo Dropout, live</strong>
-          <span class="label">the method behind my research</span>
-        </div>
-        <canvas id="mc" width="960" height="600" aria-label="Interactive chart: a small neural network predicts a curve many times with random dropout; the shaded band shows its uncertainty, widening where there is no training data."></canvas>
-        <div class="inst-ctrl">
-          <label for="pRate">Dropout rate <input id="pRate" type="range" min="0.05" max="0.5" step="0.05" value="0.1"> <span id="pVal" class="mono">0.10</span></label>
-          <button class="btn" id="resample" type="button">Resample</button>
-          <span class="readout" id="readout">Hover the chart to probe</span>
-        </div>
-        <figcaption class="inst-note">
-          <span class="key"><i style="background:var(--ink)"></i>training data</span>
-          <span class="key"><i style="background:var(--accent)"></i>mean prediction</span>
-          <span class="key"><i style="background:var(--band-soft);border:1px solid var(--band)"></i>±2σ across 100 passes</span><br>
-          A small network trains in your browser, then runs 100 times with random neurons switched off. Where the passes disagree, the model is guessing. The band widens in the gap with no data.
-        </figcaption>
-      </figure>
+      <div class="ask"><b id="q" aria-live="polite"></b><span id="tally"></span></div>
     </div>
-
+    <svg id="sky" role="img" aria-label="A flying saucer whose light beam covers the range you guess"></svg>
+    <div class="dock"><div class="wrap">
+      <label for="lo">At least <output id="loOut" for="lo"></output><input type="range" id="lo" min="0" max="1000" value="250"></label>
+      <label for="hi">At most <output id="hiOut" for="hi"></output><input type="range" id="hi" min="0" max="1000" value="750"></label>
+      <button class="btn go" type="button" id="go">Beam it up</button>
+      <p class="say" id="say" aria-live="polite">Drag the beam until you're fairly sure the cow is under it. A narrower beam scores more, but only if you catch her.</p>
+    </div></div>
+  </section>
+  <section class="wrap" style="padding-bottom:2.5rem">
     <div class="facts">
       <div class="fact"><b>2+ yrs</b><span>business analysis, ERP and travel-tech</span></div>
       <div class="fact"><b>3</b><span>High Distinctions at Macquarie so far</span></div>
@@ -432,9 +446,8 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
           <p class="prose">A Power BI dashboard on a simulated enterprise procurement scenario: 1,000 purchase orders migrating between legacy and target systems, where mapping failures cause invoice delays and financial exposure.</p>
           <h4>The question behind it</h4>
           <p class="prose">The goal was to tell someone what to do on Monday morning, not just to describe the data. Every view leads to an owner and an action: which business unit is breaching SLA, which projects carry the most exposure, and which root causes are worth automating first.</p>
-          <h4>Four views</h4>
+          <h4>Three views</h4>
           <ul>
-            <li><b>Executive:</b> mapping success, SLA breaches by business unit, top at-risk projects by exposure</li>
             <li><b>Operational:</b> invoice readiness against goods-receipt ageing, rework by root cause, a filterable action list</li>
             <li><b>Financial:</b> exposure by business unit, risk band and rework cause</li>
             <li><b>Automation:</b> a what-if slider estimating SLA breaches and minutes saved as automation coverage grows</li>
@@ -556,6 +569,24 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1p
         <div class="label">Research</div>
         <div><h2>How certain is a neural network?</h2><p>Four peer-reviewed conference papers from an undergraduate research group at BRAC University (2021–2023), led by Md Farhadul Islam and supervised by Meem Arafat Manab and Annajiat Alim Rasel. Each paper compares how different architectures express predictive uncertainty, using Monte Carlo Dropout.</p></div>
       </div>
+      <figure class="instrument" style="margin:0">
+        <div class="inst-head">
+          <strong>Monte Carlo Dropout, live</strong>
+          <span class="label">the method behind these papers</span>
+        </div>
+        <canvas id="mc" width="960" height="600" aria-label="Interactive chart: a small neural network predicts a curve many times with random dropout; the shaded band shows its uncertainty, widening where there is no training data."></canvas>
+        <div class="inst-ctrl">
+          <label for="pRate">Dropout rate <input id="pRate" type="range" min="0.05" max="0.5" step="0.05" value="0.1"> <span id="pVal" class="mono">0.10</span></label>
+          <button class="btn" id="resample" type="button">Resample</button>
+          <span class="readout" id="readout">Hover the chart to probe</span>
+        </div>
+        <figcaption class="inst-note">
+          <span class="key"><i style="background:var(--ink)"></i>training data</span>
+          <span class="key"><i style="background:var(--accent)"></i>mean prediction</span>
+          <span class="key"><i style="background:var(--band-soft);border:1px solid var(--band)"></i>±2σ across 100 passes</span><br>
+          A small network trains in your browser, then runs 100 times with random neurons switched off. Where the passes disagree, the model is guessing. The band widens in the gap with no data.
+        </figcaption>
+      </figure>
       <div class="filters" id="pubFilters">
         <button class="fbtn" aria-pressed="true" data-f="all">All</button>
         <button class="fbtn" aria-pressed="false" data-f="vision">Images</button>
@@ -680,16 +711,69 @@ const NS='http://www.w3.org/2000/svg';
 const el=(tag,attrs={},parent)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;};
 const redrawers=[];
 
-/* ---------- theme ---------- */
-const root=document.documentElement;
-try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t;}catch(e){}
-$('#themeBtn').addEventListener('click',()=>{
-  const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-  root.dataset.theme=dark?'light':'dark';
-  try{localStorage.setItem('theme',root.dataset.theme);}catch(e){}
-  redrawers.forEach(f=>f());
-});
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>redrawers.forEach(f=>f()));
+/* ---------- Beam game: guess a range, not a number ---------- */
+(function(){
+  const Q=[
+    {q:'My Python program read a file of UFO sightings. How many were in it?',a:80332,max:150000,f:v=>v.toLocaleString(),w:'80,332 sightings, parsed in plain Python with 21 out of 21 tests passing.'},
+    {q:'What share of those sightings happened in June, July or August?',a:32.8,max:100,f:v=>v.toFixed(0)+'%',w:'About 33%. July is the busiest month.'},
+    {q:'In my Sydney housing report, how much floor area came with each extra bedroom?',a:57,max:300,f:v=>v.toFixed(0)+' m²',w:'About 57 m² per bedroom. Bathrooms added nothing once you knew the bedrooms.'},
+    {q:'How many rows did I clean out of a 55,843-row diamond dataset?',a:2071,max:20000,f:v=>Math.round(v).toLocaleString(),w:'2,071 rows, leaving 53,772 I could trust.'},
+    {q:'How many times had the travel app I worked on been downloaded, at least?',a:100000,max:125000,f:v=>(v/1000).toFixed(0)+'k',w:'More than 100,000 downloads for the FirstTrip app.'}
+  ];
+  const svg=$('#sky'),lo=$('#lo'),hi=$('#hi'),go=$('#go'),say=$('#say');
+  let n=0,score=0,hits=0,done=false,over=false,W=1000,H=360,parts={};
+  const pad=()=>Math.max(28,(W-1150)/2),X=t=>pad()+t/1000*(W-2*pad());
+  const cowArt='<g transform="translate(-34 -46)"><rect x="12" y="38" width="6" height="16" fill="#12333a"/><rect x="42" y="38" width="6" height="16" fill="#12333a"/><rect x="6" y="16" width="48" height="27" rx="11" fill="#fff"/><path d="M14 17h14q3 12-7 13t-7-13zM38 30q12-3 13 6t-9 7-4-13z" fill="#12333a"/><path d="M7 22q-7 4-4 15" fill="none" stroke="#12333a" stroke-width="3" stroke-linecap="round"/><rect x="47" y="6" width="23" height="20" rx="8" fill="#fff"/><path d="M47 8l-7-3 4 9zM69 8l7-3-4 9z" fill="#12333a"/><rect x="50" y="17" width="19" height="11" rx="5.5" fill="#ff7fa5"/><circle cx="54" cy="13" r="2" fill="#12333a"/><circle cx="64" cy="13" r="2" fill="#12333a"/></g>';
+  const ufoArt='<path d="M-32 0a32 30 0 0 1 64 0z" fill="#d9f0ef"/><circle cx="0" cy="-12" r="10" fill="#23795a"/><circle cx="-4" cy="-14" r="2.4" fill="#fff"/><circle cx="5" cy="-14" r="2.4" fill="#fff"/><ellipse cx="0" cy="6" rx="74" ry="17" fill="#ff7fa5"/><ellipse cx="0" cy="13" rx="40" ry="7" fill="#e8447a"/><g fill="#ffe15a"><circle cx="-52" cy="6" r="5"/><circle cx="-20" cy="3" r="5"/><circle cx="20" cy="3" r="5"/><circle cx="52" cy="6" r="5"/></g>';
+  function build(){
+    W=svg.clientWidth||1000;H=svg.clientHeight||360;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML='';
+    const g=H-62;
+    for(let i=0;i<26;i++)el('circle',{cx:(i*397)%W,cy:12+(i*89)%(H*.55),r:i%4?1.6:2.8,fill:'#ffe15a'},svg);
+    el('path',{d:`M0 ${g-30}Q${W*.18} ${g-95} ${W*.4} ${g-28}T${W*.78} ${g-40}T${W} ${g-60}V${H}H0Z`,fill:'#0a626c'},svg);
+    parts.beam=el('path',{fill:'#ffe15a',opacity:.9},svg);
+    el('rect',{x:0,y:g,width:W,height:H-g,fill:'#084f58'},svg);
+    parts.spot=el('rect',{y:g,height:7,rx:3.5,fill:'#ffe15a'},svg);
+    const q=Q[Math.min(n,Q.length-1)];
+    [0,.25,.5,.75,1].forEach((t,i)=>{const e=el('text',{x:X(t*1000),y:g+34,'text-anchor':i?i===4?'end':'middle':'start'},svg);e.textContent=q.f(t*q.max);if(i===0)e.setAttribute('x',X(0)-8);if(i===4)e.setAttribute('x',X(1000)+8);});
+    parts.cow=el('g',{id:'cow'},svg);parts.cow.innerHTML=cowArt;parts.cow.style.transform=`translate(${X(q.a/q.max*1000)}px,${g-6}px)`;parts.cow.style.display=done?'':'none';
+    parts.ufo=el('g',{id:'ufo'},svg);parts.ufo.innerHTML=ufoArt;parts.g=g;draw();
+    if(done)settle();
+  }
+  function draw(){
+    const a=X(+lo.value),b=X(+hi.value),m=(a+b)/2,q=Q[Math.min(n,Q.length-1)];
+    const u=Math.max(84,Math.min(W-84,m));
+    parts.beam.setAttribute('d',`M${u-34} 68L${u+34} 68L${b} ${parts.g}L${a} ${parts.g}Z`);
+    parts.spot.setAttribute('x',a);parts.spot.setAttribute('width',Math.max(4,b-a));
+    parts.ufo.style.transition='none';parts.ufo.style.transform=`translate(${u}px,56px)`;
+    $('#loOut').textContent=q.f(lo.value/1000*q.max);$('#hiOut').textContent=q.f(hi.value/1000*q.max);
+  }
+  function caught(){const q=Q[n],t=q.a/q.max*1000;return t>=+lo.value&&t<=+hi.value;}
+  function settle(){if(over)return;const q=Q[n],x=X(q.a/q.max*1000);
+    if(caught()){const u=Math.max(84,Math.min(W-84,(X(+lo.value)+X(+hi.value))/2));parts.cow.style.transform=`translate(${x+(u-x)*.6}px,${parts.g-(parts.g-68)*.55}px)`;}}
+  function tally(){$('#tally').textContent=over?`${score} points`:`Question ${n+1} of ${Q.length}, ${score} points`;}
+  function ask(){done=false;lo.value=250;hi.value=750;lo.disabled=hi.disabled=false;$('#q').textContent=Q[n].q;go.textContent='Beam it up';tally();build();}
+  function move(v){if(done||over)return;v=Math.max(0,Math.min(1000,v));const e=Math.abs(v-lo.value)<Math.abs(v-hi.value)?lo:hi;set(e,v);}
+  function set(e,v){if(e===lo)lo.value=Math.min(v,hi.value-10);else hi.value=Math.max(v,+lo.value+10);draw();}
+  lo.addEventListener('input',()=>set(lo,+lo.value));hi.addEventListener('input',()=>set(hi,+hi.value));
+  let drag=null;const at=e=>{const b=svg.getBoundingClientRect();return Math.max(0,Math.min(1000,((e.clientX-b.left)/b.width*W-pad())/(W-2*pad())*1000));};
+  svg.addEventListener('pointerdown',e=>{if(done||over)return;const v=at(e);drag=Math.abs(v-lo.value)<Math.abs(v-hi.value)?lo:hi;svg.setPointerCapture(e.pointerId);set(drag,v);});
+  svg.addEventListener('pointermove',e=>{if(drag)set(drag,at(e));});
+  ['pointerup','pointercancel'].forEach(t=>svg.addEventListener(t,()=>drag=null));
+  go.addEventListener('click',()=>{
+    if(over){n=score=hits=0;over=false;say.textContent='New round. Narrow beams score more, if you catch the cow.';ask();return;}
+    if(!done){
+      done=true;lo.disabled=hi.disabled=true;const ok=caught(),pts=ok?Math.max(5,Math.round(100-(hi.value-lo.value)/10)):0;
+      if(ok){hits++;score+=pts;}
+      parts.cow.style.display='';parts.cow.getBoundingClientRect();requestAnimationFrame(settle);
+      say.textContent=(ok?`Got her, ${pts} points. `:'Missed. She was standing outside your beam. ')+Q[n].w;
+      tally();go.textContent=n<Q.length-1?'Next question':'See how you did';return;
+    }
+    if(n<Q.length-1){n++;ask();say.textContent='Drag the beam until you\'re fairly sure the cow is under it.';return;}
+    over=true;$('#q').textContent=`You caught ${hits} of ${Q.length} cows.`;tally();go.textContent='Play again';
+    say.textContent=(hits===Q.length?'You knew how unsure you were, every time. ':hits>2?'A pretty honest guesser. ':'Your beams were too narrow, which is called overconfidence. Neural networks do it too. ')+'Measuring that honesty in AI models is what my research papers are about.';
+  });
+  ask();new ResizeObserver(build).observe(svg);
+})();
 
 /* ---------- MC Dropout instrument ---------- */
 (function(){
@@ -743,7 +827,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>redrawe
   function draw(){
     const ink=css('--ink'),muted=css('--muted'),line=css('--line'),acc=css('--accent'),band=css('--band'),bandSoft=css('--band-soft'),surf=css('--surface');
     ctx.fillStyle=surf;ctx.fillRect(0,0,W,H);
-    ctx.strokeStyle=line;ctx.lineWidth=1;ctx.font='22px "IBM Plex Mono", monospace';ctx.fillStyle=muted;
+    ctx.strokeStyle=line;ctx.lineWidth=1;ctx.font='22px Figtree, sans-serif';ctx.fillStyle=muted;
     for(let y=-2;y<=2;y++){ctx.beginPath();ctx.moveTo(48,sy(y));ctx.lineTo(W-16,sy(y));ctx.stroke();ctx.fillText(String(y),10,sy(y)+7);}
     // gap shading
     ctx.fillStyle=line;ctx.globalAlpha=.35;ctx.fillRect(sx(-0.25),24,sx(0.35)-sx(-0.25),H-60);ctx.globalAlpha=1;
@@ -966,7 +1050,7 @@ const cw=[
    sum:"Acting as consultants, we designed a strategy to standardise Regional Administration workflows across SAP, Oracle and Salesforce, cut rework, and move from reactive fixes to early-warning analytics.",
    stack:"Requirements · process design · Power BI · change management",
    pts:["Problem statement and business requirements document","User flow diagrams and a user acceptance testing report","Data migration plan for moving purchase orders between legacy and target systems","Change-management and adoption roadmap with measurable benefits"],
-   mine:"My part: I led the Power BI procurement-risk dashboard, shown in full under Case studies. Contribution was split equally across the five members.",
+   mine:"My part: I led the Power BI procurement-risk dashboard, shown under Case studies. Contribution was split equally across the five members.",
    link:["#cases","See the dashboard case study"]},
   {id:"first90",kinds:["report","group"],group:"Group of 6",unit:"BUSA6430",uname:"Business Applications of AI",when:"S1 2026",
    t:"MQ First90: an AI-supported social business",
@@ -1096,7 +1180,7 @@ const skills={
     'Stakeholder engagement':['ERP requirements with the client\'s compliance team','MVP workshops with the directory app client','Airline, GDS and payment partner coordination'],
     'Agile delivery':['Sprint collaboration with engineering at Analyzen and FirstTrip']},
   'Data & BI':{'SQL':['ERP: SQL data consolidation for Power BI','FirstTrip: booking and user data analysis','BUSA8090 Data & Visualisation'],
-    'Power BI':['Procurement risk dashboard (four views)','ERP operational reporting at Analyzen'],
+    'Power BI':['Procurement risk dashboard (three views)','ERP operational reporting at Analyzen'],
     'Excel':['FirstTrip: transactional data analysis','Property inference report: VLOOKUP/XLOOKUP, t-tests, ANOVA, regression (BUSA6004)'],
     'MySQL':['Corona vaccine management system (CSE370)'],
     'MongoDB':['COMP6210 text processing lab']},
